@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "nombre": "La Carrehuela",
+    "superficie": 10000,
+    "cultivo": "trigo",
+    "estado": "sin cultivar",
+    "historial": []
+  },
+  {
+    "id": 2,
+    "nombre": "La Puchera",
+    "superficie": 6000,
+    "cultivo": "cebada",
+    "estado": "sin cultivar",
+    "historial": []
+  },
+  {
+    "id": 3,
+    "nombre": "Las Laderas",
+    "superficie": 3000,
+    "cultivo": "maiz",
+    "estado": "sin cultivar",
+    "historial": []
+  }
+]
